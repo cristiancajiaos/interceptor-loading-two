@@ -1,3 +1,7 @@
 <div class="container my-2">
-  <app-loading></app-loading>
+  @if (isLoading$ | async) {
+    <app-loading></app-loading>
+  }
+
+  <p>{{posts | json}}</p>
 </div>
